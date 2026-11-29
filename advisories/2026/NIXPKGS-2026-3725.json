@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3725",
+  "summary": "podman: security issues < 5.8.10, < 6.2.0",
+  "published": "2026-11-29T19:28:41.000Z",
+  "modified": "2026-11-29T19:28:41.000Z",
+  "upstream": [
+    "CVE-2026-123876",
+    "CVE-2026-121885"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "podman"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3725"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
