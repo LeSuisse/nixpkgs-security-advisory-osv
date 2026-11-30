@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3727",
+  "summary": "Umami through 3.5.0 SQL Injection via Reports API Filter Prefix",
+  "published": "2026-11-30T12:51:24.000Z",
+  "modified": "2026-11-30T12:51:24.000Z",
+  "upstream": [
+    "CVE-2026-138445"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "umami"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3727"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
