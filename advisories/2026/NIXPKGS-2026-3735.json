@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3735",
+  "summary": "GNU LibreDWG 0.14 before 0.15 Use-After-Free via OLE2FRAME DXF Import",
+  "published": "2026-12-01T20:08:04.000Z",
+  "modified": "2026-12-01T20:08:04.000Z",
+  "upstream": [
+    "CVE-2026-138381"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libredwg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.libredwg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.libredwg"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3735"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
