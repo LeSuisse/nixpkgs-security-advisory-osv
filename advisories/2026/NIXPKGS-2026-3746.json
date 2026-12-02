@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3746",
+  "summary": "vllm-project vLLM Multimodal Processing inputs.py ProcessorInputs.get_mm_hashes data authenticity",
+  "published": "2026-12-01T20:52:50.000Z",
+  "modified": "2026-12-01T20:52:50.000Z",
+  "upstream": [
+    "CVE-2026-139818"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vllm"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pkgsRocm.vllm"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.vllm"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pkgsRocm.python3Packages.vllm"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3746"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

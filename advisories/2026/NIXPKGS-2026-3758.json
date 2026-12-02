@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3758",
+  "summary": "GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS",
+  "published": "2026-12-01T20:55:55.000Z",
+  "modified": "2026-12-01T20:55:55.000Z",
+  "upstream": [
+    "CVE-2026-129243"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "geoserver"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3758"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

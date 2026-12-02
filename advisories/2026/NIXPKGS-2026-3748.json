@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3748",
+  "summary": "Open5GS PCF metrics.c pcf_metrics_inst_by_slice_add resource consumption",
+  "published": "2026-12-01T20:52:57.000Z",
+  "modified": "2026-12-01T20:52:57.000Z",
+  "upstream": [
+    "CVE-2026-138363"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "open5gs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "open5gs-webui"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3748"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

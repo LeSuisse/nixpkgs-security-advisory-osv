@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3756",
+  "summary": "free5GC PCF through 1.4.6 SM Policy Resource Leak via HandleCreateSmPolicyRequest",
+  "published": "2026-12-01T20:54:49.000Z",
+  "modified": "2026-12-01T20:54:49.000Z",
+  "upstream": [
+    "CVE-2026-139871"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "cpcfs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "bdftopcf"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "free5gc-pcf"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libretro.beetle-pcfx"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pcffont"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pcffont"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3756"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

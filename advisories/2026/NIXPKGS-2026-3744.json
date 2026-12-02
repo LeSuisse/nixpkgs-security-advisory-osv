@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3744",
+  "summary": "Email::Address::XS versions before 1.06 for Perl allow injection of extra addresses when formatting a display name that contains \"=?\"",
+  "published": "2026-12-01T20:52:22.000Z",
+  "modified": "2026-12-01T20:52:22.000Z",
+  "upstream": [
+    "CVE-2026-120362"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.EmailAddressXS"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.EmailAddressXS"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3744"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
