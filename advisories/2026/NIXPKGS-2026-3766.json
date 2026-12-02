@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3766",
+  "summary": "psqlodbc: security issues < 18.00.0008",
+  "published": "2026-12-02T14:14:55.000Z",
+  "modified": "2026-12-02T14:14:55.000Z",
+  "upstream": [
+    "CVE-2026-138404",
+    "CVE-2026-138405"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "psqlodbc"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "unixodbcDrivers.psql"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3766"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

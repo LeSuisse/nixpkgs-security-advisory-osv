@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3768",
+  "summary": "Packetbeat MySQL protocol parser out-of-bounds read",
+  "published": "2026-12-02T14:30:32.000Z",
+  "modified": "2026-12-02T14:30:32.000Z",
+  "upstream": [
+    "CVE-2026-141219"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "packetbeat"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "packetbeat7"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3768"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

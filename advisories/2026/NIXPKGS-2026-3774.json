@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3774",
+  "summary": "hugo: security issues < 0.170.0",
+  "published": "2026-12-02T14:37:31.000Z",
+  "modified": "2026-12-02T14:37:31.000Z",
+  "upstream": [
+    "CVE-2026-140395",
+    "CVE-2026-140394"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "hugo"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "ghosttohugo"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "gotmplfmt-hugo"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vscode-extensions.budparr.language-hugo-vscode"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3774"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

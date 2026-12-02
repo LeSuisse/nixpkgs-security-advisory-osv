@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3777",
+  "summary": "Exim before 4.100.3 allows attackers to send SMTP traffic that …",
+  "published": "2026-12-02T14:38:19.000Z",
+  "modified": "2026-12-02T14:38:19.000Z",
+  "upstream": [
+    "CVE-2026-141382"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "exim"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3777"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

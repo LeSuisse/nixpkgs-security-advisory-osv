@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3778",
+  "summary": "ZITADEL 4.0.0 before 4.20.3 CSRF via Login V2 OTP Second Factor Setup",
+  "published": "2026-12-02T14:38:21.000Z",
+  "modified": "2026-12-02T14:38:21.000Z",
+  "upstream": [
+    "CVE-2026-140410"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "zitadel"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "zitadel-tools"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3778"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

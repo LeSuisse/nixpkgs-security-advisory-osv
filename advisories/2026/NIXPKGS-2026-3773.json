@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3773",
+  "summary": "Invidious through 2.20261114.0 SSRF via Unanchored Host Validation in /videoplayback",
+  "published": "2026-12-02T14:37:07.000Z",
+  "modified": "2026-12-02T14:37:07.000Z",
+  "upstream": [
+    "CVE-2026-141315"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "invidious"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "invidious-router"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "kodiPackages.invidious"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3773"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
