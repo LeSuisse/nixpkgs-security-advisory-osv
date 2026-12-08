@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3924",
+  "summary": "gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 Heap Memory Disclosure via mux",
+  "published": "2026-12-08T16:05:21.000Z",
+  "modified": "2026-12-08T16:05:21.000Z",
+  "upstream": [
+    "CVE-2026-145801"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "gensio"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3924"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3886",
+  "summary": "rembg through 2.0.88 SSRF Filter Bypass via /api/remove",
+  "published": "2026-12-08T15:53:48.000Z",
+  "modified": "2026-12-08T15:53:48.000Z",
+  "upstream": [
+    "CVE-2026-144575"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rembg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pkgsRocm.rembg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.rembg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.rembg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pkgsRocm.python3Packages.rembg"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3886"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3891",
+  "summary": "Github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1",
+  "published": "2026-12-08T15:57:23.000Z",
+  "modified": "2026-12-08T15:57:23.000Z",
+  "upstream": [
+    "CVE-2026-115520"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nym"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "crun"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "crunch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "y-cruncher"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "speedcrunch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "ocaml-crunch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "ocamlPackages.crunch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "ocamlPackages_latest.crunch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "chickenPackages_6.chickenEggs.crunch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "chickenPackages_6.chickenEggs.crunch-simd"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vscode-extensions.\"42crunch\".vscode-openapi"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "chickenPackages_6.chickenEggs.array-morphisms-crunch"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3891"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

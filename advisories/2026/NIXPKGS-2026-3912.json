@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3912",
+  "summary": "Teleport 15.4.0 before 17.7.30 and 18.x before 18.11.3 Unauthenticated Proxy Crash via Oversized WebSocket Frame",
+  "published": "2026-12-08T16:03:30.000Z",
+  "modified": "2026-12-08T16:03:30.000Z",
+  "upstream": [
+    "CVE-2026-144489"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "teleport"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "teleport_17"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "teleport_18"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "lomiri.teleports"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "obs-studio-plugins.obs-teleport"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3912"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

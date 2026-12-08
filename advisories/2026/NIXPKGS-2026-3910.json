@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3910",
+  "summary": "perlPackages.CryptOpenPGP: security issues < 1.22",
+  "published": "2026-12-08T16:03:00.000Z",
+  "modified": "2026-12-08T16:03:00.000Z",
+  "upstream": [
+    "CVE-2026-125429",
+    "CVE-2026-134760",
+    "CVE-2026-134727",
+    "CVE-2026-134869",
+    "CVE-2026-134729",
+    "CVE-2026-134725",
+    "CVE-2026-134728",
+    "CVE-2026-137701",
+    "CVE-2026-107442",
+    "CVE-2026-134622"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.CryptOpenPGP"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.CryptOpenPGP"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3910"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

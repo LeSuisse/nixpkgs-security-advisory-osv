@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3921",
+  "summary": "Dragonfly through 2.1.0 Pre-Authentication Memory Exhaustion via RESP Bulk Length Header",
+  "published": "2026-12-08T16:05:04.000Z",
+  "modified": "2026-12-08T16:05:04.000Z",
+  "upstream": [
+    "CVE-2026-145820"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "dragonflydb"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "dragonfly-reverb"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.dragonfly"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.dragonfly"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.dragonfly2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.dragonfly2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3921"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3913",
+  "summary": "FreeScout before 1.8.254 Customer Visibility Bypass via Email Normalization Mismatch",
+  "published": "2026-12-08T16:03:42.000Z",
+  "modified": "2026-12-08T16:03:42.000Z",
+  "upstream": [
+    "CVE-2026-145559"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "freescout"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3913"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

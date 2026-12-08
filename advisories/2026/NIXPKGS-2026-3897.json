@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3897",
+  "summary": "traccar: security issues < 6.18.0",
+  "published": "2026-12-08T15:59:38.000Z",
+  "modified": "2026-12-08T15:59:38.000Z",
+  "upstream": [
+    "CVE-2026-144619",
+    "CVE-2026-144617"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "traccar"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pytraccar"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pytraccar"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3897"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

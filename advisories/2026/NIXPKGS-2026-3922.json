@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3922",
+  "summary": "Synapse through 1.166.0 Open Redirect via Registration requestToken next_link",
+  "published": "2026-12-08T16:05:10.000Z",
+  "modified": "2026-12-08T16:05:10.000Z",
+  "upstream": [
+    "CVE-2026-145806"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "synapse"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "synapse-bt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "synapse-admin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-unwrapped"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rust-synapse-compress-state"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.azure-mgmt-synapse"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.azure-mgmt-synapse"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.azure-synapse-spark"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.azure-synapse-spark"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-plugins.matrix-synapse-pam"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.azure-synapse-artifacts"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.azure-synapse-artifacts"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-plugins.matrix-synapse-ldap3"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-plugins.synapse-http-antispam"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.azure-synapse-accesscontrol"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.azure-synapse-accesscontrol"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-plugins.matrix-http-rendezvous-synapse"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-plugins.matrix-synapse-mjolnir-antispam"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.azure-synapse-managedprivateendpoints"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.azure-synapse-managedprivateendpoints"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-plugins.matrix-synapse-shared-secret-auth"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "matrix-synapse-plugins.matrix-synapse-s3-storage-provider"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3922"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

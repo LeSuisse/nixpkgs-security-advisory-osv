@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3896",
+  "summary": "SurrealDB before 4.0.0 Authorization Bypass via DDL Namespace Recreation",
+  "published": "2026-12-08T15:57:44.000Z",
+  "modified": "2026-12-08T15:57:44.000Z",
+  "upstream": [
+    "CVE-2026-145070"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "surrealdb"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "surrealdb-surrealkv"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "surrealdb-migrations"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3896"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

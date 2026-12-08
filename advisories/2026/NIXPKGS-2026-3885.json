@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3885",
+  "summary": "Grub2: heap out-of-bounds write in grub2 dns response parsing due to reparse accumulation in recv_hook",
+  "published": "2026-12-08T15:53:41.000Z",
+  "modified": "2026-12-08T15:53:41.000Z",
+  "upstream": [
+    "CVE-2026-92728"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2_pvgrub_image"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2_pvhgrub_image"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3885"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3887",
+  "summary": "tusd before 2.10.3 Unauthenticated Data Deletion via gcsstore Termination ID Prefix",
+  "published": "2026-12-08T15:53:56.000Z",
+  "modified": "2026-12-08T15:53:56.000Z",
+  "upstream": [
+    "CVE-2026-144622"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "tusd"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3887"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

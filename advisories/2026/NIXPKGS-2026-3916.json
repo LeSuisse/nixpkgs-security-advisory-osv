@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3916",
+  "summary": "Hypercorn through 0.18.0 WSGI Header Spoofing via Underscore Header Names",
+  "published": "2026-12-08T16:04:06.000Z",
+  "modified": "2026-12-08T16:04:06.000Z",
+  "upstream": [
+    "CVE-2026-145494"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.hypercorn"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.hypercorn"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3916"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

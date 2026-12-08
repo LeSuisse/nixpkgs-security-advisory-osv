@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3915",
+  "summary": "Hoppscotch through 2026.11.1 Cross-Team Information Disclosure via exportCollectionToJSON",
+  "published": "2026-12-08T16:03:58.000Z",
+  "modified": "2026-12-08T16:03:58.000Z",
+  "upstream": [
+    "CVE-2026-145495"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "hoppscotch"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3915"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

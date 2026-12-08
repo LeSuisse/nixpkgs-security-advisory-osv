@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3888",
+  "summary": "plv8 through 3.2.5 Denial of Service via GetJsonbValue Stack Allocation",
+  "published": "2026-12-08T15:54:04.000Z",
+  "modified": "2026-12-08T15:54:04.000Z",
+  "upstream": [
+    "CVE-2026-144683"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "postgresqlPackages.plv8"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "postgresql14Packages.plv8"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "postgresql15Packages.plv8"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "postgresql16Packages.plv8"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "postgresql17Packages.plv8"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "postgresql18Packages.plv8"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3888"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

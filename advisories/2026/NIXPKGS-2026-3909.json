@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3909",
+  "summary": "Dynaconf 3.2.13 through 3.3.5 Information Disclosure via @format Object Traversal",
+  "published": "2026-12-08T16:02:19.000Z",
+  "modified": "2026-12-08T16:02:19.000Z",
+  "upstream": [
+    "CVE-2026-144578"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.dynaconf"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.dynaconf"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3909"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

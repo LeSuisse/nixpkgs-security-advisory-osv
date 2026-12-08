@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3911",
+  "summary": "OpenObserve through 1.2.0 CSV Formula Injection via RUM Log Message Export",
+  "published": "2026-12-08T16:03:15.000Z",
+  "modified": "2026-12-08T16:03:15.000Z",
+  "upstream": [
+    "CVE-2026-145557"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "openobserve"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "openobserve-ee"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3911"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
