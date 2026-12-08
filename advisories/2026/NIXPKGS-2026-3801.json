@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3801",
+  "summary": "python3Packages.httpx2: security issues < 2.18.0",
+  "published": "2026-12-08T14:01:53.000Z",
+  "modified": "2026-12-08T14:01:53.000Z",
+  "upstream": [
+    "CVE-2026-140868",
+    "CVE-2026-142230",
+    "CVE-2026-142020",
+    "CVE-2026-132651"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.httpx2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.httpx2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.httpx2-pytest"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.httpx2-pytest"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3801"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

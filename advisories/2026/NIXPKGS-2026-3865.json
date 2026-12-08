@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3865",
+  "summary": "Pixelfed through 0.15.2 Remote Profile Deletion via DeleteWorker Signature Check",
+  "published": "2026-12-08T14:20:05.000Z",
+  "modified": "2026-12-08T14:20:05.000Z",
+  "upstream": [
+    "CVE-2026-144668"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pixelfed"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3865"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

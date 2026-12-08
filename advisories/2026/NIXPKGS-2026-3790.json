@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3790",
+  "summary": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+  "published": "2026-12-08T13:56:10.000Z",
+  "modified": "2026-12-08T13:56:10.000Z",
+  "upstream": [
+    "CVE-2026-137007"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.django-cms"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.django-cms"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3790"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

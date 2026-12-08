@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3804",
+  "summary": "calibre-web: security issues <= 0.6.27",
+  "published": "2026-12-08T14:03:01.000Z",
+  "modified": "2026-12-08T14:03:01.000Z",
+  "upstream": [
+    "CVE-2026-142261",
+    "CVE-2026-142260",
+    "CVE-2026-142262"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "calibre-web"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3804"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

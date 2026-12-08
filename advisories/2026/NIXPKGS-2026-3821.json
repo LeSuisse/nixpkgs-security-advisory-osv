@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3821",
+  "summary": "PyPika through 0.51.1 SQL Injection via ClickHouse Search and ToFixedString Functions",
+  "published": "2026-12-08T14:07:55.000Z",
+  "modified": "2026-12-08T14:07:55.000Z",
+  "upstream": [
+    "CVE-2026-142206"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pypika"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pypika"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3821"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3840",
+  "summary": "n8n-io n8n Webhook workflow-publication-applier.ts publish toctou",
+  "published": "2026-12-08T14:13:01.000Z",
+  "modified": "2026-12-08T14:13:01.000Z",
+  "upstream": [
+    "CVE-2026-142025"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-nodes-carbonejs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-nodes-evolution-api"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-task-runner-launcher"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3840"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

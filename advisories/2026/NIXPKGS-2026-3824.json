@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3824",
+  "summary": "Stirling-PDF 3.0.0 through 3.5.0 SSRF Bypass via ApiIntegrationValidator IPv6 Metadata Check",
+  "published": "2026-12-08T14:08:17.000Z",
+  "modified": "2026-12-08T14:08:17.000Z",
+  "upstream": [
+    "CVE-2026-142292"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "stirling-pdf"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "stirling-pdf-free"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "stirling-pdf-desktop"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3824"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

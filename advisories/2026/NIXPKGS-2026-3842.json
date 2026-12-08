@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3842",
+  "summary": "PAPPL through 1.4.13 Divide-by-Zero DoS via papplJobFilterImage",
+  "published": "2026-12-08T14:14:20.000Z",
+  "modified": "2026-12-08T14:14:20.000Z",
+  "upstream": [
+    "CVE-2026-144437"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pappl"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3842"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

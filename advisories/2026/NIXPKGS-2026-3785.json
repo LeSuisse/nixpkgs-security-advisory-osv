@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3785",
+  "summary": "siyuan: security issues < 3.8.12",
+  "published": "2026-12-08T13:54:08.000Z",
+  "modified": "2026-12-08T13:54:08.000Z",
+  "upstream": [
+    "CVE-2026-145093",
+    "CVE-2026-145039",
+    "CVE-2026-145058",
+    "CVE-2026-145600",
+    "CVE-2026-145596",
+    "CVE-2026-145595",
+    "CVE-2026-145601",
+    "CVE-2026-145598",
+    "CVE-2026-145597",
+    "CVE-2026-144211",
+    "CVE-2026-145023",
+    "CVE-2026-145062",
+    "CVE-2026-145602",
+    "CVE-2026-145029",
+    "CVE-2026-145078",
+    "CVE-2026-145056",
+    "CVE-2026-145049",
+    "CVE-2026-145032",
+    "CVE-2026-144203",
+    "CVE-2026-145053",
+    "CVE-2026-145089",
+    "CVE-2026-145064",
+    "CVE-2026-145057",
+    "CVE-2026-145024"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "siyuan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3785"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3853",
+  "summary": "Nezha before 2.6.2 Memory Exhaustion DoS via Unbounded JSON in AfterFind",
+  "published": "2026-12-08T14:15:32.000Z",
+  "modified": "2026-12-08T14:15:32.000Z",
+  "upstream": [
+    "CVE-2026-145092"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nezha"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nezha-agent"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nezha-theme-user"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nezha-theme-admin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nezha-theme-nazhua"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3853"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

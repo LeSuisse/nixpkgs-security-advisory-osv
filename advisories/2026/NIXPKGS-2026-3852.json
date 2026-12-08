@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3852",
+  "summary": "Netatalk 2.2.0 before 4.6.1 Unauthenticated Denial of Service via Out-of-Bounds FD_SET in afpd",
+  "published": "2026-12-08T14:15:22.000Z",
+  "modified": "2026-12-08T14:15:22.000Z",
+  "upstream": [
+    "CVE-2026-143955"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "netatalk"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3852"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

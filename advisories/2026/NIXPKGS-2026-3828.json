@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3828",
+  "summary": "phpExtensions.swoole: security issues < 6.2.7, < 6.1.14",
+  "published": "2026-12-08T14:10:00.000Z",
+  "modified": "2026-12-08T14:10:00.000Z",
+  "upstream": [
+    "CVE-2026-142096",
+    "CVE-2026-142097",
+    "CVE-2026-142095"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "phpExtensions.swoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "php82Extensions.swoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "php83Extensions.swoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "php84Extensions.swoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "phpExtensions.openswoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "php83Extensions.openswoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "php84Extensions.openswoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "php85Extensions.openswoole"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "php86Extensions.openswoole"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3828"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

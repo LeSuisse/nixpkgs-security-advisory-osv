@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3797",
+  "summary": "komodo: security issues <= 2.3.4",
+  "published": "2026-12-08T14:00:03.000Z",
+  "modified": "2026-12-08T14:00:03.000Z",
+  "upstream": [
+    "CVE-2026-142252",
+    "CVE-2026-133542",
+    "CVE-2026-133546",
+    "CVE-2026-133538",
+    "CVE-2026-133544"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "komodo"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3797"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3849",
+  "summary": "Improper Limitation of a Pathname to a Restricted Directory in Jirafeau",
+  "published": "2026-12-08T14:15:05.000Z",
+  "modified": "2026-12-08T14:15:05.000Z",
+  "upstream": [
+    "CVE-2026-144503"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "jirafeau"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3849"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

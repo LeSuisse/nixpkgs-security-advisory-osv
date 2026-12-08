@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3834",
+  "summary": "go-ethereum through 1.17.10 Denial of Service via eth/72 GetCells Request Amplification",
+  "published": "2026-12-08T14:10:40.000Z",
+  "modified": "2026-12-08T14:10:40.000Z",
+  "upstream": [
+    "CVE-2026-142157"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "go-ethereum"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3834"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

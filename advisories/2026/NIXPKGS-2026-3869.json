@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3869",
+  "summary": "thanos: security issues <= 0.42.5",
+  "published": "2026-12-08T14:23:05.000Z",
+  "modified": "2026-12-08T14:23:05.000Z",
+  "upstream": [
+    "CVE-2026-144680",
+    "CVE-2026-144679"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "thanos"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3869"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

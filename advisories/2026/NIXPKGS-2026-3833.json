@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3833",
+  "summary": "Dgraph 25.4.0 through 25.5.1 Zero Admin Token Disclosure via Debug Endpoints",
+  "published": "2026-12-08T14:10:39.000Z",
+  "modified": "2026-12-08T14:10:39.000Z",
+  "upstream": [
+    "CVE-2026-142181"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "dgraph"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "coqPackages.dpdgraph"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.GDGraph"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.GDGraph"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rocqPackages.dpdgraph"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3833"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

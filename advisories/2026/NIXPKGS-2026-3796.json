@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3796",
+  "summary": "Netdata through 2.13.0 Use-After-Free via Data API Cardinality Limit",
+  "published": "2026-12-08T13:59:21.000Z",
+  "modified": "2026-12-08T13:59:21.000Z",
+  "upstream": [
+    "CVE-2026-146587"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "netdata"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "netdataCloud"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.netdata"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.netdata"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.netdata-pandas"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.netdata-pandas"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3796"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

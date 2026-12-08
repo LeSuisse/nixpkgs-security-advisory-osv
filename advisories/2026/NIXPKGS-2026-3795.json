@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3795",
+  "summary": "rabbitmq-server: security issues < 4.3.8",
+  "published": "2026-12-08T13:58:56.000Z",
+  "modified": "2026-12-08T13:58:56.000Z",
+  "upstream": [
+    "CVE-2026-144250",
+    "CVE-2026-144237",
+    "CVE-2026-144236",
+    "CVE-2026-144234",
+    "CVE-2026-144253",
+    "CVE-2026-144255",
+    "CVE-2026-144233",
+    "CVE-2026-145663",
+    "CVE-2026-144252",
+    "CVE-2026-144248",
+    "CVE-2026-144240",
+    "CVE-2026-144247",
+    "CVE-2026-144251",
+    "CVE-2026-144239",
+    "CVE-2026-144235",
+    "CVE-2026-144263",
+    "CVE-2026-144254",
+    "CVE-2026-144249",
+    "CVE-2026-144241",
+    "CVE-2026-144246",
+    "CVE-2026-144238",
+    "CVE-2026-144242"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rabbitmq-server"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3795"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

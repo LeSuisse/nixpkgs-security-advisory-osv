@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3829",
+  "summary": "GoatCounter through 2.7.0 CSV Formula Injection via Pageview Export",
+  "published": "2026-12-08T14:10:20.000Z",
+  "modified": "2026-12-08T14:10:20.000Z",
+  "upstream": [
+    "CVE-2026-142306"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "goatcounter"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3829"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

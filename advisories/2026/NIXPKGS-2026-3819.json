@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3819",
+  "summary": "monica: security issues =<5.0.0-beta.5",
+  "published": "2026-12-08T14:06:46.000Z",
+  "modified": "2026-12-08T14:06:46.000Z",
+  "upstream": [
+    "CVE-2026-142257",
+    "CVE-2026-142258"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "monica"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3819"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

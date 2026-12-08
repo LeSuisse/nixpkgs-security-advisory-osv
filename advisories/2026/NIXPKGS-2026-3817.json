@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3817",
+  "summary": "Missing per-server scoping in Mattermost Desktop pre-auth/basic-auth modal allows cross-server denial of service",
+  "published": "2026-12-08T14:05:54.000Z",
+  "modified": "2026-12-08T14:05:54.000Z",
+  "upstream": [
+    "CVE-2026-118985"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "mattermost"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "mattermostLatest"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "mattermost-desktop"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.mattermostdriver"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.mattermostdriver"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3817"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

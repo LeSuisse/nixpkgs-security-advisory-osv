@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3859",
+  "summary": "tablib through 3.11.0 TeX Injection via LaTeX Export Caption",
+  "published": "2026-12-08T14:16:24.000Z",
+  "modified": "2026-12-08T14:16:24.000Z",
+  "upstream": [
+    "CVE-2026-144573"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.tablib"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.tablib"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3859"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

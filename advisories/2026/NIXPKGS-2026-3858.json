@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3858",
+  "summary": "libid3tag through 0.16.4 Integer Overflow via id3_parse_latin1",
+  "published": "2026-12-08T14:15:56.000Z",
+  "modified": "2026-12-08T14:15:56.000Z",
+  "upstream": [
+    "CVE-2026-145361"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libid3tag"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3858"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

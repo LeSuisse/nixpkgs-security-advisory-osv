@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3815",
+  "summary": "Meilisearch through 1.59.0 Information Disclosure via GET /tasks and GET /batches",
+  "published": "2026-12-08T14:05:34.000Z",
+  "modified": "2026-12-08T14:05:34.000Z",
+  "upstream": [
+    "CVE-2026-142335"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "meilisearch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.meilisearch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.meilisearch"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3815"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

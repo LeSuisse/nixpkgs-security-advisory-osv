@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3793",
+  "summary": "GNU libcdio 0.93 through 2.4.0 NULL Pointer Dereference via udf_ff_traverse()",
+  "published": "2026-12-08T13:57:02.000Z",
+  "modified": "2026-12-08T13:57:02.000Z",
+  "upstream": [
+    "CVE-2026-146825"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libcdio"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libcdio-paranoia"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3793"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

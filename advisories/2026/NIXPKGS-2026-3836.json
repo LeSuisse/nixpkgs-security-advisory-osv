@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3836",
+  "summary": "Jackett through 0.25.77 XSS via Release Description in Search Results Tooltip",
+  "published": "2026-12-08T14:10:50.000Z",
+  "modified": "2026-12-08T14:10:50.000Z",
+  "upstream": [
+    "CVE-2026-142293"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "jackett"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3836"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

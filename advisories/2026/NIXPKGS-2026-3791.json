@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3791",
+  "summary": "warpgate: security issues < 0.31.1",
+  "published": "2026-12-08T13:56:46.000Z",
+  "modified": "2026-12-08T13:56:46.000Z",
+  "upstream": [
+    "CVE-2026-146599",
+    "CVE-2026-146598",
+    "CVE-2026-146597",
+    "CVE-2026-146600"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "warpgate"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3791"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

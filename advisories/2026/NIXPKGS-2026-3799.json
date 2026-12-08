@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3799",
+  "summary": "nextflow: security issues =<26.10.7",
+  "published": "2026-12-08T14:00:51.000Z",
+  "modified": "2026-12-08T14:00:51.000Z",
+  "upstream": [
+    "CVE-2026-142236",
+    "CVE-2026-142237"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nextflow"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3799"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

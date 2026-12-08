@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3812",
+  "summary": "consul: security issues < 2.1.1",
+  "published": "2026-12-08T14:05:13.000Z",
+  "modified": "2026-12-08T14:05:13.000Z",
+  "upstream": [
+    "CVE-2026-135251",
+    "CVE-2026-135265",
+    "CVE-2026-135255"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "consul"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "envconsul"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "consul-alerts"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "consul-template"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.consul"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.consul"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "prometheus-consul-exporter"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "terraform-providers.consul"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "openbaoPlugins.secrets-consul"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "terraform-providers.hashicorp_consul"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3812"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

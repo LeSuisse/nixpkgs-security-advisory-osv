@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3860",
+  "summary": "Mealie 3.22.0 through 3.32.0 SSRF via FlareSolverr Escalation",
+  "published": "2026-12-08T14:16:34.000Z",
+  "modified": "2026-12-08T14:16:34.000Z",
+  "upstream": [
+    "CVE-2026-144594"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "mealie"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.aiomealie"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.aiomealie"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3860"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

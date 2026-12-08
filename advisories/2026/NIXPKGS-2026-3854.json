@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3854",
+  "summary": "geopy through 2.5.0 ReDoS via Point.from_string POINT_PATTERN",
+  "published": "2026-12-08T14:15:34.000Z",
+  "modified": "2026-12-08T14:15:34.000Z",
+  "upstream": [
+    "CVE-2026-144574"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.geopy"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.geopy"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3854"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

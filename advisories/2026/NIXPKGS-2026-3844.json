@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3844",
+  "summary": "feedparser through 6.0.14 XSS via SVG xlink:href and Form Action",
+  "published": "2026-12-08T14:14:48.000Z",
+  "modified": "2026-12-08T14:14:48.000Z",
+  "upstream": [
+    "CVE-2026-142694"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.feedparser"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.feedparser"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.feedparser-sgmllib"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.feedparser-sgmllib"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3844"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

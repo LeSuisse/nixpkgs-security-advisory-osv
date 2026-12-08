@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3839",
+  "summary": "n8n-io n8n Agent agent-chat-hitl-resume-handler.ts handleAction authorization",
+  "published": "2026-12-08T14:13:00.000Z",
+  "modified": "2026-12-08T14:13:00.000Z",
+  "upstream": [
+    "CVE-2026-142024"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-nodes-carbonejs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-nodes-evolution-api"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-task-runner-launcher"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3839"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

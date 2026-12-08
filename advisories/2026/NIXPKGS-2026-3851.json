@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3851",
+  "summary": "Deluge 2.1.0 through 2.2.0 Stored XSS via Web UI Status Tab Tracker Status",
+  "published": "2026-12-08T14:15:17.000Z",
+  "modified": "2026-12-08T14:15:17.000Z",
+  "upstream": [
+    "CVE-2026-144676"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "deluge"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "deluged"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "deluge-2_x"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "deluge-gtk"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "prometheus-deluge-exporter"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.deluge-client"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.deluge-client"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3851"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

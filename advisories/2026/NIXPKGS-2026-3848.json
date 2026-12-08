@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3848",
+  "summary": "bacnet-stack through 1.7.0 Broadcast Injection via BBMD Distribute-Broadcast-To-Network",
+  "published": "2026-12-08T14:15:03.000Z",
+  "modified": "2026-12-08T14:15:03.000Z",
+  "upstream": [
+    "CVE-2026-144204"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "bacnet-stack"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3848"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

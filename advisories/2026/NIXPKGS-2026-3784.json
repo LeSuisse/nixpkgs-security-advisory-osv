@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3784",
+  "summary": "youtrack: security issues < 2026.3.21046",
+  "published": "2026-12-08T13:52:27.000Z",
+  "modified": "2026-12-08T13:52:27.000Z",
+  "upstream": [
+    "CVE-2026-146676",
+    "CVE-2026-146677",
+    "CVE-2026-146680",
+    "CVE-2026-146678",
+    "CVE-2026-146679",
+    "CVE-2026-146681",
+    "CVE-2026-146675"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "youtrack"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "youtrack-cli"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3784"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

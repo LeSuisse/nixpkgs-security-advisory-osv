@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3810",
+  "summary": "pairdrop: security issues <= 1.11.3",
+  "published": "2026-12-08T14:04:34.000Z",
+  "modified": "2026-12-08T14:04:34.000Z",
+  "upstream": [
+    "CVE-2026-142300",
+    "CVE-2026-142304"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pairdrop"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3810"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3803",
+  "summary": "kotlin: security issues < 2.5.0",
+  "published": "2026-12-08T14:02:26.000Z",
+  "modified": "2026-12-08T14:02:26.000Z",
+  "upstream": [
+    "CVE-2026-135282",
+    "CVE-2026-135283",
+    "CVE-2026-135285",
+    "CVE-2026-135284"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "kotlin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "kotlin-cli"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "kotlin-native"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "kotlin-language-server"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "kotlin-interactive-shell"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "tree-sitter-grammars.tree-sitter-kotlin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vscode-extensions.mathiasfrohlich.kotlin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vimPlugins.nvim-treesitter-parsers.kotlin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.tree-sitter-grammars.tree-sitter-kotlin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.tree-sitter-grammars.tree-sitter-kotlin"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3803"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

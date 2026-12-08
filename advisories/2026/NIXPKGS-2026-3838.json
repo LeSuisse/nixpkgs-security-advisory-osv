@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3838",
+  "summary": "salt: security issues < 3008.6, < 3007.18",
+  "published": "2026-12-08T14:12:35.000Z",
+  "modified": "2026-12-08T14:12:35.000Z",
+  "upstream": [
+    "CVE-2026-41866",
+    "CVE-2026-59325",
+    "CVE-2026-47810",
+    "CVE-2026-47824",
+    "CVE-2026-47799",
+    "CVE-2026-47817",
+    "CVE-2026-47796",
+    "CVE-2026-47811",
+    "CVE-2026-41865",
+    "CVE-2026-47820",
+    "CVE-2026-47805",
+    "CVE-2026-41868",
+    "CVE-2026-47806",
+    "CVE-2026-47808",
+    "CVE-2026-47804",
+    "CVE-2026-47797",
+    "CVE-2026-41867",
+    "CVE-2026-59384",
+    "CVE-2026-47815",
+    "CVE-2026-47798",
+    "CVE-2026-47854"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "salt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "basalt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vkbasalt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "salt-lint"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vkbasalt-cli"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "basalt-monado"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.saltine"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "bruteforce-salted-openssl"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.ddc-core-salt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "chickenPackages_5.chickenEggs.salt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "chickenPackages_6.chickenEggs.salt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vscode-extensions.tobiasalthoff.atom-material-theme"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3838"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

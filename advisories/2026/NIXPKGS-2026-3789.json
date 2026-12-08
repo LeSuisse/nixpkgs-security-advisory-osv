@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3789",
+  "summary": "Adminer before 6.3.1 RCE via SQLite file: URI in check_sqlite_name()",
+  "published": "2026-12-08T13:56:01.000Z",
+  "modified": "2026-12-08T13:56:01.000Z",
+  "upstream": [
+    "CVE-2026-145605"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "adminer"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "adminerevo"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3789"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

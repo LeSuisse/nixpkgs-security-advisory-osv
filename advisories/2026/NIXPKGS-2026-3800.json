@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3800",
+  "summary": "Regclient through 0.11.7 SSRF via BlobHead Descriptor URLs",
+  "published": "2026-12-08T14:01:06.000Z",
+  "modified": "2026-12-08T14:01:06.000Z",
+  "upstream": [
+    "CVE-2026-142208"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "regbot"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "regctl"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "regsync"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "regclient"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3800"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

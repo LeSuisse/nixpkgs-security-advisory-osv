@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3872",
+  "summary": "AsyncSSH before 2.24.2 Arbitrary File Write via SCP Client Download",
+  "published": "2026-12-08T14:51:44.000Z",
+  "modified": "2026-12-08T14:51:44.000Z",
+  "upstream": [
+    "CVE-2026-144666"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.asyncssh"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.asyncssh"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3872"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
