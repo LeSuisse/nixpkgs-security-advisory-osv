@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3947",
+  "summary": "Grub2: grub2: heap out-of-bounds in luks1 af split-key decrypt when keysize*stripes is not sector-aligned",
+  "published": "2026-12-11T13:58:52.000Z",
+  "modified": "2026-12-11T13:58:52.000Z",
+  "upstream": [
+    "CVE-2026-115872"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2_pvgrub_image"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2_pvhgrub_image"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3947"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

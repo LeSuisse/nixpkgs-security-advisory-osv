@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3949",
+  "summary": "aiortc before 1.17.0 Infinite Loop via Zero-Length SCTP Parameter",
+  "published": "2026-12-11T13:58:58.000Z",
+  "modified": "2026-12-11T13:58:58.000Z",
+  "upstream": [
+    "CVE-2026-149956"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.aiortc"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.aiortc"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3949"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

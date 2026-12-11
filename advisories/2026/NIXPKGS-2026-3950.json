@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3950",
+  "summary": "cloud-init: Administrator password disclosure in instance data on OpenStack config drive instances",
+  "published": "2026-12-11T13:59:02.000Z",
+  "modified": "2026-12-11T13:59:02.000Z",
+  "upstream": [
+    "CVE-2026-122155"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "cloud-init"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3950"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

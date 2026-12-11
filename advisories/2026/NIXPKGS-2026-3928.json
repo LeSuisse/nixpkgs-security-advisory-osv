@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3928",
+  "summary": "buildkit: security issues < 0.35.2",
+  "published": "2026-12-11T12:30:54.000Z",
+  "modified": "2026-12-11T12:30:54.000Z",
+  "upstream": [
+    "CVE-2026-147365",
+    "CVE-2026-148832",
+    "CVE-2026-147363",
+    "CVE-2026-147362",
+    "CVE-2026-147367",
+    "CVE-2026-147369",
+    "CVE-2026-147368",
+    "CVE-2026-147366",
+    "CVE-2026-147364"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildkit"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildkit-nix"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildkite-cli"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildkite-agent"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildkite-agent-metrics"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildkite-test-collector-rust"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pybuildkite"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pybuildkite"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "terraform-providers.buildkite"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "terraform-providers.buildkite_buildkite"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3928"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

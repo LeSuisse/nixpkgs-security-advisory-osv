@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3933",
+  "summary": "tmuxinator: security issues < 3.4.3",
+  "published": "2026-12-11T12:51:41.000Z",
+  "modified": "2026-12-11T12:51:41.000Z",
+  "upstream": [
+    "CVE-2026-149554",
+    "CVE-2026-149552",
+    "CVE-2026-149555",
+    "CVE-2026-149553"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "tmuxinator"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3933"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

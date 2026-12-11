@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3940",
+  "summary": "Rekor through 1.6.5 Signer Attribution Forgery via Unverified JAR Signature Block",
+  "published": "2026-12-11T13:58:23.000Z",
+  "modified": "2026-12-11T13:58:23.000Z",
+  "upstream": [
+    "CVE-2026-148944"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rekor-cli"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rekor-server"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.sigstore-rekor-types"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.sigstore-rekor-types"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3940"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

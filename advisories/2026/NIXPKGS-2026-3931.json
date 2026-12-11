@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3931",
+  "summary": "dolibarr: security issues < 24.0.4",
+  "published": "2026-12-11T12:47:38.000Z",
+  "modified": "2026-12-11T12:47:38.000Z",
+  "upstream": [
+    "CVE-2026-149672",
+    "CVE-2026-149670",
+    "CVE-2026-149671"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "dolibarr"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3931"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

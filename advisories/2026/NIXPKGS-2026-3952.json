@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3952",
+  "summary": "n8n: security issues < 2.49.7",
+  "published": "2026-12-11T13:59:47.000Z",
+  "modified": "2026-12-11T13:59:47.000Z",
+  "upstream": [
+    "CVE-2026-149414",
+    "CVE-2026-149415",
+    "CVE-2026-149417",
+    "CVE-2026-149416"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-nodes-carbonejs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-nodes-evolution-api"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "n8n-task-runner-launcher"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3952"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

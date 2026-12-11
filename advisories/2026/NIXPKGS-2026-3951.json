@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3951",
+  "summary": "APScheduler 3.0.0 through 3.11.3 Unsafe Deserialization via Persistent Job Stores",
+  "published": "2026-12-11T13:59:06.000Z",
+  "modified": "2026-12-11T13:59:06.000Z",
+  "upstream": [
+    "CVE-2026-149782"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.apscheduler"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.apscheduler"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.flask-apscheduler"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.flask-apscheduler"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.django-apscheduler"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.django-apscheduler"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3951"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

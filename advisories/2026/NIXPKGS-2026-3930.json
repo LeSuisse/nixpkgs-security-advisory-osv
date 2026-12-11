@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3930",
+  "summary": "orjson: security issues =<3.13.0",
+  "published": "2026-12-11T12:44:03.000Z",
+  "modified": "2026-12-11T12:44:03.000Z",
+  "upstream": [
+    "CVE-2026-120506",
+    "CVE-2026-111182",
+    "CVE-2026-111186",
+    "CVE-2026-111189"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.orjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.orjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.drf-orjson-renderer"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.drf-orjson-renderer"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3930"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

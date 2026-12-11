@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3932",
+  "summary": "pretix: security issues < 2026.10.1",
+  "published": "2026-12-11T12:49:13.000Z",
+  "modified": "2026-12-11T12:49:13.000Z",
+  "upstream": [
+    "CVE-2026-131172",
+    "CVE-2026-148587",
+    "CVE-2026-148589",
+    "CVE-2026-148588",
+    "CVE-2026-148668",
+    "CVE-2026-148590",
+    "CVE-2026-148586"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pretix"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pretix-banktool"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3932"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

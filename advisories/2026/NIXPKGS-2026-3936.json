@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3936",
+  "summary": "django-import-export before 4.4.6 Authorization Bypass via Primary Key Reassignment on Import",
+  "published": "2026-12-11T13:20:16.000Z",
+  "modified": "2026-12-11T13:20:16.000Z",
+  "upstream": [
+    "CVE-2026-149969"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.django-import-export"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.django-import-export"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3936"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
