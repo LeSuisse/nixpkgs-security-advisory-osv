@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3971",
+  "summary": "Librelp: librelp: peer authentication bypass via improper tls peer validation",
+  "published": "2026-12-11T16:06:21.000Z",
+  "modified": "2026-12-11T16:06:21.000Z",
+  "upstream": [
+    "CVE-2026-146709"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "librelp"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3971"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

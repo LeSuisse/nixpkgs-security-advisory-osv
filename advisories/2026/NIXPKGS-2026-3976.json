@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3976",
+  "summary": "dnsmasq 2.93 Signal Handler Race Condition in DNSSEC TCP Child Pipe",
+  "published": "2026-12-11T16:06:48.000Z",
+  "modified": "2026-12-11T16:06:48.000Z",
+  "upstream": [
+    "CVE-2026-149676"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "dnsmasq"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "prometheus-dnsmasq-exporter"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3976"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3965",
+  "summary": "Memray before 1.21.0 XSS via Thread Names in HTML Reports",
+  "published": "2026-12-11T16:05:50.000Z",
+  "modified": "2026-12-11T16:05:50.000Z",
+  "upstream": [
+    "CVE-2026-149692"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "memray"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.memray"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.memray"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pytest-memray"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pytest-memray"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3965"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

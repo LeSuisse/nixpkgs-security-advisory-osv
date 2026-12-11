@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3972",
+  "summary": "Rsyslog: rsyslog: peer authentication bypass via improper certificate subject validation",
+  "published": "2026-12-11T16:06:22.000Z",
+  "modified": "2026-12-11T16:06:22.000Z",
+  "upstream": [
+    "CVE-2026-146718"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rsyslog"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rsyslog-light"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3972"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3954",
+  "summary": "Pangolin 1.19.3 before 1.27.2 Missing Authorization via p-host Header in Browser Gateway",
+  "published": "2026-12-11T16:04:45.000Z",
+  "modified": "2026-12-11T16:04:45.000Z",
+  "upstream": [
+    "CVE-2026-149952"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pangolin-cli"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "fosrl-pangolin"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3954"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

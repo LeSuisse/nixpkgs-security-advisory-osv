@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3955",
+  "summary": "Multica 0.4.10 through 0.14.3 SSRF via ConnectVCS instance_url",
+  "published": "2026-12-11T16:04:51.000Z",
+  "modified": "2026-12-11T16:04:51.000Z",
+  "upstream": [
+    "CVE-2026-149510"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "multica-cli"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.network-multicast"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3955"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

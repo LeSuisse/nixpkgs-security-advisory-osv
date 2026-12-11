@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3956",
+  "summary": "Librepo: librepo: null pointer dereference when parsing crafted repository metadata (dos)",
+  "published": "2026-12-11T16:04:52.000Z",
+  "modified": "2026-12-11T16:04:52.000Z",
+  "upstream": [
+    "CVE-2026-149375"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "librepo"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "librepods"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.librepo"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.librepo"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3956"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

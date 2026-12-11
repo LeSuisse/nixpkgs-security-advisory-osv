@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3966",
+  "summary": "Rsyslog: rsyslog: kernel log record manipulation via secondary pri token re-parsing",
+  "published": "2026-12-11T16:05:52.000Z",
+  "modified": "2026-12-11T16:05:52.000Z",
+  "upstream": [
+    "CVE-2026-146723"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rsyslog"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rsyslog-light"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3966"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3961",
+  "summary": "Grub2: grub2: stack-based buffer overflow leading to denial of service via crafted luks2 json metadata",
+  "published": "2026-12-11T16:05:10.000Z",
+  "modified": "2026-12-11T16:05:10.000Z",
+  "upstream": [
+    "CVE-2026-13017"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2_pvgrub_image"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "grub2_pvhgrub_image"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3961"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
