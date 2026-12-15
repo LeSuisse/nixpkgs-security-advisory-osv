@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3978",
+  "summary": "Artifex MuJS jsproperty.c itflatten recursion",
+  "published": "2026-12-15T10:13:31.000Z",
+  "modified": "2026-12-15T10:13:31.000Z",
+  "upstream": [
+    "CVE-2026-150743"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "mujs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.mujson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.mujson"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3978"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
