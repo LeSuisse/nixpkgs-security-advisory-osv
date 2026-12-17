@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3996",
+  "summary": "Readeck through 0.23.6 Server-Side Request Forgery via Wallabag Importer",
+  "published": "2026-12-17T12:31:02.000Z",
+  "modified": "2026-12-17T12:31:02.000Z",
+  "upstream": [
+    "CVE-2026-151977"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "readeck"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3996"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

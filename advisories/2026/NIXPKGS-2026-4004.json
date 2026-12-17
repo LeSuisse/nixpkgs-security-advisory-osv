@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4004",
+  "summary": "antiword: security issues < 0.38",
+  "published": "2026-12-17T12:32:25.000Z",
+  "modified": "2026-12-17T12:32:25.000Z",
+  "upstream": [
+    "CVE-2026-151650",
+    "CVE-2026-151651"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "antiword"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4004"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

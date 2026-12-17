@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4056",
+  "summary": "PgCat leaks session state between clients when backend connection cleanup is skipped",
+  "published": "2026-12-17T12:38:28.000Z",
+  "modified": "2026-12-17T12:38:28.000Z",
+  "upstream": [
+    "CVE-2026-122268"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pgcat"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4056"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

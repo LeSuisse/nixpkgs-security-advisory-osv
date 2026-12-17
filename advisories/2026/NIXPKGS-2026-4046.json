@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4046",
+  "summary": "Meilisearch through 1.60.1 Tenant Token Filter Bypass via Foreign Key Hydration",
+  "published": "2026-12-17T12:36:58.000Z",
+  "modified": "2026-12-17T12:36:58.000Z",
+  "upstream": [
+    "CVE-2026-152861"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "meilisearch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.meilisearch"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.meilisearch"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4046"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

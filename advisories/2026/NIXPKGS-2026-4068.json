@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4068",
+  "summary": "containerd CRI plugin: mount and snapshot leak when container checkpoint restore fails",
+  "published": "2026-12-17T12:39:22.000Z",
+  "modified": "2026-12-17T12:39:22.000Z",
+  "upstream": [
+    "CVE-2026-154488"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "containerd"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nomad-driver-containerd"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4068"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3994",
+  "summary": "osxphotos through 0.78.3 Argument Injection via ExifTool File Names",
+  "published": "2026-12-17T12:30:58.000Z",
+  "modified": "2026-12-17T12:30:58.000Z",
+  "upstream": [
+    "CVE-2026-151931"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.osxphotos"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.osxphotos"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3994"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

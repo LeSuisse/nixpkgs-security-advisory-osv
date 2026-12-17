@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4039",
+  "summary": "SQLite through 3.55.0 Use-After-Free via FTS5 Auxiliary Function",
+  "published": "2026-12-17T12:36:21.000Z",
+  "modified": "2026-12-17T12:36:21.000Z",
+  "upstream": [
+    "CVE-2026-152923"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "sqlite"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4039"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

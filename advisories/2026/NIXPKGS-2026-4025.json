@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4025",
+  "summary": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 Missing Authorization via Omitted VACM Module",
+  "published": "2026-12-17T12:35:19.000Z",
+  "modified": "2026-12-17T12:35:19.000Z",
+  "upstream": [
+    "CVE-2026-151973"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "net-snmp"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.NetSNMP"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.NetSNMP"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4025"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

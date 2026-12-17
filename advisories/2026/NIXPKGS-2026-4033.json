@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4033",
+  "summary": "py7zr through 1.1.4 Path Traversal via Symlink Race in Concurrent Extraction",
+  "published": "2026-12-17T12:35:56.000Z",
+  "modified": "2026-12-17T12:35:56.000Z",
+  "upstream": [
+    "CVE-2026-152865"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "py7zr"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.py7zr"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.py7zr"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4033"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

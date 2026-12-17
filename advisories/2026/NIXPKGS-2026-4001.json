@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4001",
+  "summary": "siyuan: security issues < 3.9.0",
+  "published": "2026-12-17T12:31:45.000Z",
+  "modified": "2026-12-17T12:31:45.000Z",
+  "upstream": [
+    "CVE-2026-151503",
+    "CVE-2026-151500",
+    "CVE-2026-151502",
+    "CVE-2026-151504",
+    "CVE-2026-151505",
+    "CVE-2026-151501"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "siyuan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4001"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3989",
+  "summary": "evince: security issues < 48.5",
+  "published": "2026-12-17T12:03:57.000Z",
+  "modified": "2026-12-17T12:03:57.000Z",
+  "upstream": [
+    "CVE-2026-149759",
+    "CVE-2026-151718",
+    "CVE-2026-151237"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "evince"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pantheon.evince"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3989"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

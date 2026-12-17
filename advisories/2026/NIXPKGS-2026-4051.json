@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4051",
+  "summary": "Logseq through 2.0.4 CLI OS Command Injection via cli.edn OAuth Endpoint",
+  "published": "2026-12-17T12:37:38.000Z",
+  "modified": "2026-12-17T12:37:38.000Z",
+  "upstream": [
+    "CVE-2026-152869"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "logseq"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "logseq_2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "logseq-og"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4051"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

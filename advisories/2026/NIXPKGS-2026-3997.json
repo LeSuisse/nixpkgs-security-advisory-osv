@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3997",
+  "summary": "Net-SNMP snmpd 5.10.pre1 before 5.10.rc2 Improper Privilege Management via Writable NET-SNMP-EXTEND-MIB",
+  "published": "2026-12-17T12:31:07.000Z",
+  "modified": "2026-12-17T12:31:07.000Z",
+  "upstream": [
+    "CVE-2026-151974"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "net-snmp"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.NetSNMP"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.NetSNMP"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3997"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

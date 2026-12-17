@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4047",
+  "summary": "python3-saml through 1.16.0 Signature Wrapping via validate_metadata_sign",
+  "published": "2026-12-17T12:37:29.000Z",
+  "modified": "2026-12-17T12:37:29.000Z",
+  "upstream": [
+    "CVE-2026-152871"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.python3-saml"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.python3-saml"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4047"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

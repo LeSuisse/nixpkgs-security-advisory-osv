@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4034",
+  "summary": "ownCloud Infinite Scale through 8.2.4 File Extension Policy Bypass via Upload-Metadata",
+  "published": "2026-12-17T12:36:00.000Z",
+  "modified": "2026-12-17T12:36:00.000Z",
+  "upstream": [
+    "CVE-2026-152884"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "ocis"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "ocis_5-bin"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4034"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4040",
+  "summary": "WordPress Antispam Bee plugin < 2.12.0 - Cross Site Scripting (XSS) vulnerability",
+  "published": "2026-12-17T12:36:23.000Z",
+  "modified": "2026-12-17T12:36:23.000Z",
+  "upstream": [
+    "CVE-2026-148768"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.plugins.antispam-bee"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4040"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

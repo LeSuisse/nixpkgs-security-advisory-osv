@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3993",
+  "summary": "AsyncSSH 1.13.1 before 2.24.2 Authentication Bypass via Host-Based Authentication",
+  "published": "2026-12-17T12:30:52.000Z",
+  "modified": "2026-12-17T12:30:52.000Z",
+  "upstream": [
+    "CVE-2026-151769"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.asyncssh"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.asyncssh"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3993"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

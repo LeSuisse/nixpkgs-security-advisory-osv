@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4061",
+  "summary": "Pki-core: dogtag-pki: redhat-pki: pki-core: kra key status modification omits realm authorization check performed by read path",
+  "published": "2026-12-17T12:38:43.000Z",
+  "modified": "2026-12-17T12:38:43.000Z",
+  "upstream": [
+    "CVE-2026-152659"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.dogtag-pki"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.dogtag-pki"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4061"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

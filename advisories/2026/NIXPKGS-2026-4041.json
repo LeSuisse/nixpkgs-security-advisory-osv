@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4041",
+  "summary": "Neovim 0.10.0 before 0.13.0 Stack-based Buffer Overflow via grid_line Cell in TUI",
+  "published": "2026-12-17T12:36:31.000Z",
+  "modified": "2026-12-17T12:36:31.000Z",
+  "upstream": [
+    "CVE-2026-152809"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "neovim-qt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "neovim-gtk"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "neovim-remote"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libvterm-neovim"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "neovim-unwrapped"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "neovim-qt-unwrapped"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.NeovimExt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.NeovimExt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vimPlugins.LanguageClient-neovim"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vscode-extensions.asvetliakov.vscode-neovim"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4041"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

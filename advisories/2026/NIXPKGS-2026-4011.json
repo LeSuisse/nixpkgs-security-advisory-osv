@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4011",
+  "summary": "id3lib through 3.8.3 Heap-based Buffer Overflow via ID3_Tag::Size() in Render()",
+  "published": "2026-12-17T12:34:15.000Z",
+  "modified": "2026-12-17T12:34:15.000Z",
+  "upstream": [
+    "CVE-2026-151649"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "id3lib"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4011"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4014",
+  "summary": "Twenty 1.19.0 through 2.71.2 XSS via javascript: Loopback OAuth Redirect URI",
+  "published": "2026-12-17T12:34:28.000Z",
+  "modified": "2026-12-17T12:34:28.000Z",
+  "upstream": [
+    "CVE-2026-151150"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "twenty"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.themes.twentytwenty"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.themes.twentynineteen"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.themes.twentytwentyone"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.themes.twentytwentytwo"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.themes.twentytwentyfive"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.themes.twentytwentyfour"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wordpressPackages.themes.twentytwentythree"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4014"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

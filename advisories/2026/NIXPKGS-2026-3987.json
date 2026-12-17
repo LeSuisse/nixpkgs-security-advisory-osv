@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3987",
+  "summary": "krb5: security issues < 1.22.4",
+  "published": "2026-12-17T11:38:24.000Z",
+  "modified": "2026-12-17T11:38:24.000Z",
+  "upstream": [
+    "CVE-2026-131918",
+    "CVE-2026-138338",
+    "CVE-2026-131917",
+    "CVE-2026-144716",
+    "CVE-2026-137717",
+    "CVE-2026-144713",
+    "CVE-2026-144714"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "krb5"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libkrb5"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pam_krb5"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.krb5"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.krb5"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.AuthenKrb5"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.AuthenKrb5"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.AuthenKrb5Admin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.AuthenKrb5Admin"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3987"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

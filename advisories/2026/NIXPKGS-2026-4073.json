@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4073",
+  "summary": "Webkitgtk: cookie policy and samesite bypass via file: documents and blob: popups",
+  "published": "2026-12-17T12:39:43.000Z",
+  "modified": "2026-12-17T12:39:43.000Z",
+  "upstream": [
+    "CVE-2026-154236"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "webkitgtk_4_1"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "webkitgtk_6_0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4073"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

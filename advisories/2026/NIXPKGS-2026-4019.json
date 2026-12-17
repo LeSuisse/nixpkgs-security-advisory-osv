@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4019",
+  "summary": "Phonopy through 4.14.0 Insecure Deserialization via YAML Loader",
+  "published": "2026-12-17T12:34:48.000Z",
+  "modified": "2026-12-17T12:34:48.000Z",
+  "upstream": [
+    "CVE-2026-151930"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.phonopy"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.phonopy"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4019"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

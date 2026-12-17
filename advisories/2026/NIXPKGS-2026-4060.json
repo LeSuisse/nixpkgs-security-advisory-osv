@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4060",
+  "summary": "libEtPan through 2.0.1 Improper Certificate Validation in GnuTLS Backend",
+  "published": "2026-12-17T12:38:39.000Z",
+  "modified": "2026-12-17T12:38:39.000Z",
+  "upstream": [
+    "CVE-2026-152982"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libetpan"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4060"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

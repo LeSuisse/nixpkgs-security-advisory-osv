@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4005",
+  "summary": "pypiserver through 2.4.3 Cross-Site Request Forgery via remove_pkg Action",
+  "published": "2026-12-17T12:32:32.000Z",
+  "modified": "2026-12-17T12:32:32.000Z",
+  "upstream": [
+    "CVE-2026-151152"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pypiserver"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pypiserver"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pypiserver"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4005"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

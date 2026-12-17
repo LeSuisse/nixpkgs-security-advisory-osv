@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3990",
+  "summary": "hostapd 2.12 through 2.12.2 Heap Out-of-Bounds Write via wpa_verify_key_mic()",
+  "published": "2026-12-17T12:30:32.000Z",
+  "modified": "2026-12-17T12:30:32.000Z",
+  "upstream": [
+    "CVE-2026-151535"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "hostapd"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "hostapd-mana"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3990"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4029",
+  "summary": "Tencent RapidJSON Schema Validation schema.h AppendToken integer overflow",
+  "published": "2026-12-17T12:35:43.000Z",
+  "modified": "2026-12-17T12:35:43.000Z",
+  "upstream": [
+    "CVE-2026-151564"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "luaPackages.rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "lua51Packages.rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "lua52Packages.rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "lua53Packages.rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "lua54Packages.rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "lua55Packages.rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "luajitPackages.rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.python-rapidjson"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.python-rapidjson"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4029"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

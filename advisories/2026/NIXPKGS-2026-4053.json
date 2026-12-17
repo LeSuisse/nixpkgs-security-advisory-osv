@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4053",
+  "summary": "GPAC MP4Box through 26.07.0 Type Confusion in Bitmap_BuildGraph via XMT",
+  "published": "2026-12-17T12:37:53.000Z",
+  "modified": "2026-12-17T12:37:53.000Z",
+  "upstream": [
+    "CVE-2026-152918"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "gpac"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "gpac-unstable"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4053"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

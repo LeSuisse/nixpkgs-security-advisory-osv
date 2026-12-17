@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4052",
+  "summary": "Syncthing strelaypoolsrv through 2.2.0 SSRF via statusAddr Parameter",
+  "published": "2026-12-17T12:37:51.000Z",
+  "modified": "2026-12-17T12:37:51.000Z",
+  "upstream": [
+    "CVE-2026-152883"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "syncthing"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "syncthingtray"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "syncthing-relay"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "syncthing-discovery"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "syncthingtray-minimal"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.aiosyncthing"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.aiosyncthing"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "gnomeExtensions.syncthing-toggle"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "gnomeExtensions.syncthing-indicator"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4052"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

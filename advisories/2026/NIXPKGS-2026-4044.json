@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4044",
+  "summary": "Blocky before 0.38.0 Client IP Spoofing via X-Forwarded-For Header",
+  "published": "2026-12-17T12:36:46.000Z",
+  "modified": "2026-12-17T12:36:46.000Z",
+  "upstream": [
+    "CVE-2026-152626"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "blocky"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4044"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

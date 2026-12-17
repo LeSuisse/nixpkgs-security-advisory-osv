@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4008",
+  "summary": "Parsimonious through 0.11.0 Denial of Service via Uncontrolled Recursion in Expression.match_core",
+  "published": "2026-12-17T12:33:21.000Z",
+  "modified": "2026-12-17T12:33:21.000Z",
+  "upstream": [
+    "CVE-2026-151966"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.parsimonious"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.parsimonious"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4008"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

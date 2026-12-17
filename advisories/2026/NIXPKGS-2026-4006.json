@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4006",
+  "summary": "python3Packages.shiny: security issues < 1.16.0",
+  "published": "2026-12-17T12:33:06.000Z",
+  "modified": "2026-12-17T12:33:06.000Z",
+  "upstream": [
+    "CVE-2026-123728",
+    "CVE-2026-123729",
+    "CVE-2026-123725",
+    "CVE-2026-123726"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.shiny"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.shiny"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.shinychat"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.shinychat"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vscode-extensions.posit.shiny"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4006"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

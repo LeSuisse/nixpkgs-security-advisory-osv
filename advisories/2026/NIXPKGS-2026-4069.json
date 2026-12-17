@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4069",
+  "summary": "Buildbot through 4.4.0rc1 Secret Disclosure via Unredacted Build Properties API",
+  "published": "2026-12-17T12:39:27.000Z",
+  "modified": "2026-12-17T12:39:27.000Z",
+  "upstream": [
+    "CVE-2026-154385"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-ui"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-full"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-worker"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-plugins.www"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-plugins.badges"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-plugins.grid-view"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-ui"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-plugins.buildbot-pkg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-plugins.console-view"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-pkg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-full"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-plugins.waterfall-view"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbot-plugins.wsgi-dashboards"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-worker"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-plugins.www"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-plugins.badges"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-plugins.grid-view"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-plugins.buildbot-pkg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-plugins.console-view"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-plugins.waterfall-view"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "buildbotPackages.buildbot-plugins.wsgi-dashboards"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4069"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

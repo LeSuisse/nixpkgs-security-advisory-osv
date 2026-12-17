@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3984",
+  "summary": "libgit2: security issues < 1.9.8",
+  "published": "2026-12-17T10:17:06.000Z",
+  "modified": "2026-12-17T10:17:06.000Z",
+  "upstream": [
+    "CVE-2026-154462",
+    "CVE-2026-154429",
+    "CVE-2026-154428"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libgit2"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libgit2-glib"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.hlibgit2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3984"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
