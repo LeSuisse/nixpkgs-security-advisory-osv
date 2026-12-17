@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3981",
+  "summary": "mediawiki: security issues < 1.46.5, < 1.45.9",
+  "published": "2026-12-17T09:59:06.000Z",
+  "modified": "2026-12-17T09:59:06.000Z",
+  "upstream": [
+    "CVE-2026-151279",
+    "CVE-2026-151288",
+    "CVE-2026-151292",
+    "CVE-2026-151278",
+    "CVE-2026-151294",
+    "CVE-2026-151259",
+    "CVE-2026-151296",
+    "CVE-2026-151274",
+    "CVE-2026-151277",
+    "CVE-2026-151280",
+    "CVE-2026-151291",
+    "CVE-2026-151261"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "mediawiki"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.mediawiki-langcodes"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.mediawiki-langcodes"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3981"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

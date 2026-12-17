@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-3982",
+  "summary": "pgbouncer: security issues < 1.26.2",
+  "published": "2026-12-17T10:03:38.000Z",
+  "modified": "2026-12-17T10:03:38.000Z",
+  "upstream": [
+    "CVE-2026-145681",
+    "CVE-2026-145686",
+    "CVE-2026-145679",
+    "CVE-2026-145687",
+    "CVE-2026-145683",
+    "CVE-2026-145678",
+    "CVE-2026-145684",
+    "CVE-2026-145680",
+    "CVE-2026-145685",
+    "CVE-2026-145682"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pgbouncer"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "prometheus-pgbouncer-exporter"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-3982"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
