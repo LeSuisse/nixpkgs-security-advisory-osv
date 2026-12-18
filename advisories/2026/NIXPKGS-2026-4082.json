@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4082",
+  "summary": "SQLite through 3.55.0 Use-After-Free via FTS5 highlight() Forged Cursor ID",
+  "published": "2026-12-18T16:39:07.000Z",
+  "modified": "2026-12-18T16:39:07.000Z",
+  "upstream": [
+    "CVE-2026-154741"
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4082"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

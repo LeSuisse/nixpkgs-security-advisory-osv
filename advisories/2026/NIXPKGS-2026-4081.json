@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4081",
+  "summary": "bbot: security issues < 3.1.1",
+  "published": "2026-12-18T16:38:57.000Z",
+  "modified": "2026-12-18T16:38:57.000Z",
+  "upstream": [
+    "CVE-2026-155133",
+    "CVE-2026-155135",
+    "CVE-2026-155134",
+    "CVE-2026-155136"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "bbot"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "hebbot"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4081"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
