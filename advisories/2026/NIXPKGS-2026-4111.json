@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4111",
+  "summary": "DigitalOcean do-agent before 3.18.18 does not keep root-executed files owned …",
+  "published": "2026-12-23T14:44:33.000Z",
+  "modified": "2026-12-23T14:44:33.000Z",
+  "upstream": [
+    "CVE-2026-156263"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "do-agent"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4111"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4133",
+  "summary": "Xastir through 2.2.6 Stack Buffer Overflow via Server Port Callsign in doHash",
+  "published": "2026-12-23T14:47:50.000Z",
+  "modified": "2026-12-23T14:47:50.000Z",
+  "upstream": [
+    "CVE-2026-156927"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "xastir"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4133"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

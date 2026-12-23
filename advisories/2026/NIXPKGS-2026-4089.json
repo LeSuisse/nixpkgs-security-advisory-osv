@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4089",
+  "summary": "hostapd: security issues =< 2.12.2",
+  "published": "2026-12-23T11:34:21.000Z",
+  "modified": "2026-12-23T11:34:21.000Z",
+  "upstream": [
+    "CVE-2026-156773",
+    "CVE-2026-156776",
+    "CVE-2026-156771",
+    "CVE-2026-156774",
+    "CVE-2026-156775",
+    "CVE-2026-156770",
+    "CVE-2026-156772"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "hostapd"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "hostapd-mana"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4089"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

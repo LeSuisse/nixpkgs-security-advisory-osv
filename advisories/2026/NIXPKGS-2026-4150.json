@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4150",
+  "summary": "Snipe-IT 8.8.4 before 8.8.7 License Key Disclosure via MCP list_licenses",
+  "published": "2026-12-23T14:49:41.000Z",
+  "modified": "2026-12-23T14:49:41.000Z",
+  "upstream": [
+    "CVE-2026-158275"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "snipe-it"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4150"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

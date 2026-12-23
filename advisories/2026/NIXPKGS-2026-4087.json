@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4087",
+  "summary": "Fleet through 5.0.1 CSV Formula Injection via Report Export Results",
+  "published": "2026-12-23T11:16:21.000Z",
+  "modified": "2026-12-23T11:16:21.000Z",
+  "upstream": [
+    "CVE-2026-156323"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "fleet"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "fleetctl"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "fleet-orbit"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "fleet-desktop"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "fleeting-plugin-aws"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "azure-cli-extensions.fleet"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.tesla-fleet-api"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.tesla-fleet-api"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4087"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

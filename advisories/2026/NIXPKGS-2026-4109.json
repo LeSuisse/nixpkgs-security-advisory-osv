@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4109",
+  "summary": "Distribution before 3.1.5 sends headers such as Authorization to cross-origin …",
+  "published": "2026-12-23T14:44:21.000Z",
+  "modified": "2026-12-23T14:44:21.000Z",
+  "upstream": [
+    "CVE-2026-156266"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "distribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "protege-distribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.LinuxDistribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.LinuxDistribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.DistributionMetadata"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.normaldistribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.DistributionMetadata"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.ParseLocalDistribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.distribution-nixpkgs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.ParseLocalDistribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perlPackages.StatisticsDistributions"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.distribution-opensuse"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "perl5Packages.StatisticsDistributions"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.splitmix-distributions"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.ngx-export-distribution"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "haskellPackages.distribution-nixpkgs-unstable"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4109"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4147",
+  "summary": "gunicorn Dirty Arbiters Streaming client.py DirtyStreamIterator._read_next_chunk information disclosure",
+  "published": "2026-12-23T14:49:28.000Z",
+  "modified": "2026-12-23T14:49:28.000Z",
+  "upstream": [
+    "CVE-2026-157163"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.gunicorn"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.gunicorn"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4147"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

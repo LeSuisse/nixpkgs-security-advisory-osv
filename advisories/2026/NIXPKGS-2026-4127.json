@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4127",
+  "summary": "libLAS 1.7.0 through 1.8.1 Stack Buffer Overflow via GeoTIFF Citation in CheckUTM",
+  "published": "2026-12-23T14:46:53.000Z",
+  "modified": "2026-12-23T14:46:53.000Z",
+  "upstream": [
+    "CVE-2026-156929"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libLAS"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "liblas"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "liblastfmSF"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "liblastfm-vambrose"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "libsForQt5.liblastfm"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4127"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

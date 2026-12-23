@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4134",
+  "summary": "nomacs 3.22.0-rc.2 before 3.22.6 and 3.23.1 through 3.23.5 Heap Buffer Overflow via loadROH",
+  "published": "2026-12-23T14:47:55.000Z",
+  "modified": "2026-12-23T14:47:55.000Z",
+  "upstream": [
+    "CVE-2026-156764"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nomacs"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nomacs-qt6"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4134"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

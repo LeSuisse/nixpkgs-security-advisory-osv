@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4099",
+  "summary": "olsrd 0.5.6 through 0.9.8 Out-of-bounds Write via olsr_calculate_tc_border",
+  "published": "2026-12-23T14:40:45.000Z",
+  "modified": "2026-12-23T14:40:45.000Z",
+  "upstream": [
+    "CVE-2026-155631"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "olsrd"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "oonf-olsrd2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4099"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

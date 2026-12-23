@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4106",
+  "summary": "Wasmtime before 36.0.24 Denial of Service via Component Self-Instantiation with Resources",
+  "published": "2026-12-23T14:44:05.000Z",
+  "modified": "2026-12-23T14:44:05.000Z",
+  "upstream": [
+    "CVE-2026-156174"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wasmtime"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wasmtime_36"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "wasmtime_48"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.wasmtime"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.wasmtime"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4106"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

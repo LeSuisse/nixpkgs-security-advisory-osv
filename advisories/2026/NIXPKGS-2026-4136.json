@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4136",
+  "summary": "Starlette-Admin before 1.0.5 Missing Authorization via File Serving Routes",
+  "published": "2026-12-23T14:48:13.000Z",
+  "modified": "2026-12-23T14:48:13.000Z",
+  "upstream": [
+    "CVE-2026-156655"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.starlette-admin"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.starlette-admin"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4136"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

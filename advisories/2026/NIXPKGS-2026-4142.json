@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4142",
+  "summary": "PDM 2.10.0 before 2.30.0 External Directory Deletion via Committed .venv Symlink",
+  "published": "2026-12-23T14:48:56.000Z",
+  "modified": "2026-12-23T14:48:56.000Z",
+  "upstream": [
+    "CVE-2026-158255"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "pdm"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pdm-pep517"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pdm-pep517"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pdm-backend"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pdm-backend"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pdm-build-locked"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pdm-build-locked"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4142"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4132",
+  "summary": "Xastir through 2.2.6 NULL Pointer Dereference via UDP_Server in x_spider.c",
+  "published": "2026-12-23T14:47:41.000Z",
+  "modified": "2026-12-23T14:47:41.000Z",
+  "upstream": [
+    "CVE-2026-156928"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "xastir"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4132"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

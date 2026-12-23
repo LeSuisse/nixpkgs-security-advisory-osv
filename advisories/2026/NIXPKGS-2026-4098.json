@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4098",
+  "summary": "nfdump: security issues < 1.7.9",
+  "published": "2026-12-23T14:40:34.000Z",
+  "modified": "2026-12-23T14:40:34.000Z",
+  "upstream": [
+    "CVE-2026-94554",
+    "CVE-2026-102694"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "nfdump"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4098"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

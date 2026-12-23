@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4144",
+  "summary": "Dolibarr before 24.0.5 Missing Authorization via assignsalerepresentative and affectuser Mass Actions",
+  "published": "2026-12-23T14:49:13.000Z",
+  "modified": "2026-12-23T14:49:13.000Z",
+  "upstream": [
+    "CVE-2026-158236"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "dolibarr"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4144"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

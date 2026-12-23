@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4102",
+  "summary": "OpenTofu before 1.12.13 and 1.13.0 before 1.13.11 SSH Bastion Host Key Verification Bypass",
+  "published": "2026-12-23T14:42:50.000Z",
+  "modified": "2026-12-23T14:42:50.000Z",
+  "upstream": [
+    "CVE-2026-156109"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "opentofu"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "opentofu-mcp-server"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4102"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

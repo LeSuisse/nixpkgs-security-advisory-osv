@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4137",
+  "summary": "OpenJPEG OpenJPIP through 2.5.4 NULL Pointer Dereference via recv_ack()",
+  "published": "2026-12-23T14:48:14.000Z",
+  "modified": "2026-12-23T14:48:14.000Z",
+  "upstream": [
+    "CVE-2026-157918"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "openjpeg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.pylibjpeg-openjpeg"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.pylibjpeg-openjpeg"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4137"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

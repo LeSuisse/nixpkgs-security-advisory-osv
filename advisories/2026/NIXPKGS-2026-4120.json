@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4120",
+  "summary": "Modemmanager: modemmanager: at command injection in the mbm plugin",
+  "published": "2026-12-23T14:45:56.000Z",
+  "modified": "2026-12-23T14:45:56.000Z",
+  "upstream": [
+    "CVE-2026-156493"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "modemmanager"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "kdePackages.modemmanager-qt"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "prometheus-modemmanager-exporter"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4120"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}

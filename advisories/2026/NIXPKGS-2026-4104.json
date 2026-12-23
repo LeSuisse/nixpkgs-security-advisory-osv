@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4104",
+  "summary": "Vyper through 0.5.0b2 Gas Griefing via Bounded ABI Decode Offset Check Order",
+  "published": "2026-12-23T14:43:59.000Z",
+  "modified": "2026-12-23T14:43:59.000Z",
+  "upstream": [
+    "CVE-2026-156154"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "vyper"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python313Packages.vyper"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "python314Packages.vyper"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4104"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
