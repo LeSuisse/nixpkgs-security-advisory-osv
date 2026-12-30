@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.7.5",
+  "id": "NIXPKGS-2026-4155",
+  "summary": "sing-box before 1.14.12 and 1.15.0-beta.7 Routing Rule Bypass via Trailing Dot",
+  "published": "2026-12-30T06:43:26.000Z",
+  "modified": "2026-12-30T06:43:26.000Z",
+  "upstream": [
+    "CVE-2026-161951"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "sing-box"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "Nixpkgs",
+        "name": "sing-box-dashboard"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "http://tracker.security.nixos.org/issues/NIXPKGS-2026-4155"
+    },
+    {
+      "type": "WEB"
+    }
+  ]
+}
